@@ -37,6 +37,6 @@ Outside of research, I enjoy basketball, movies, and TV series. :basketball: :mo
 <!--;hide=stars,commits,prs,issues,contribs-->
 <!--https://github.com/anuraghazra/github-readme-stats/tree/master-->
 
-[![Top Langs](https://github-readme-stats-rouge-zeta.vercel.app/api/top-langs/?username=chenjq16&layout=donut&theme=dracula)](https://github.com/anuraghazra/github-readme-stats)
+[![Top Langs]({{ site.external_services.github_readme_stats_url }}/api/top-langs/?username=chenjq16&layout=donut&theme=dracula)](https://github.com/stats-organization/github-stats-extended)
 
 <!--vercel-->
