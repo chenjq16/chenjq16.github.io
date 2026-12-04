@@ -33,10 +33,4 @@ My research focuses on robotic motion planning, learning from demonstration, and
 
 Outside of research, I enjoy basketball, movies, and TV series. :basketball: :movie_camera: :tv: :robot:
 
-<!--[![Anurag's GitHub stats](https://github-readme-stats-rouge-zeta.vercel.app/api?username=chenjq16&hide=stars,prs,issues,contribs&count_private=true&show_icons=true&theme=dracula)](https://github.com/anuraghazra/github-readme-stats)-->
-<!--;hide=stars,commits,prs,issues,contribs-->
-<!--https://github.com/anuraghazra/github-readme-stats/tree/master-->
-
 [![Top Langs]({{ site.external_services.github_readme_stats_url }}/api/top-langs/?username=chenjq16&layout=donut&theme=dracula)](https://github.com/stats-organization/github-stats-extended)
-
-<!--vercel-->
