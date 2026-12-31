@@ -1,0 +1,9 @@
+# Upstream al-folio commit that this site's framework files were last synced to.
+# To sync again, diff from this commit to the new release or commit, apply the
+# result, then update the value below:
+#
+#   git fetch --depth=1 https://github.com/alshedivat/al-folio.git <commit> <new>
+#   git diff <commit> <new> -- Gemfile Gemfile.lock _config.yml package.json \
+#     package-lock.json .github/workflows bin purgecss.config.js Dockerfile \
+#     docker-compose.yml docker-compose-slim.yml .devcontainer | git apply --3way
+4674d290242e4949a2f53e81f97fdd19b2ed03ef
