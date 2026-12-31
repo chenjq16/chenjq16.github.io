@@ -1,6 +1,43 @@
 ---
 ---
 
+@article{chen_scale-normalized_2027,
+	title = {Scale-normalized multi-constraint guidance for diffusion-based motion planning},
+	volume = {209},
+	copyright = {http://creativecommons.org/licenses/by/4.0/},
+	issn = {0921-8890},
+	url = {https://www.sciencedirect.com/science/article/pii/S0921889026005828},
+	html = {https://www.sciencedirect.com/science/article/pii/S0921889026005828},
+	doi = {10.1016/j.robot.2026.105911},
+	abstract = {Robot motion planners must satisfy collision avoidance alongside auxiliary constraints, such as joint limits, smoothness, and end-effector orientation. Diffusion planners can steer a learned trajectory prior with cost-gradient guidance at inference time, without retraining. However, auxiliary corrections can compete with collision avoidance and cause planning failures. Balancing these objectives requires careful weight tuning as gradient scales vary across costs and planning conditions. We present Scale-Normalized Multi-Constraint Guidance (SCG), a training-free, inference-time method that uses an online collision-gradient reference to set a magnitude budget for each auxiliary gradient and clips gradients that exceed their budgets. For the remaining collision–orientation trade-off, we generate candidates with a fixed range of orientation guidance strengths and select among them using collision scores and orientation requirements. We evaluate on 1800 MπNets benchmark problems against our baseline, the ensemble diffusion planner EDMP with clean-trajectory cost evaluation. Its collision success is below the 86.13\% reported for EDMP and the rates recent planners report under different criteria. Paired against this baseline, SCG raises orientation-qualified success from 38.5\% to 56.4\% with collision success unchanged (75.6\% vs. 75.9\%). An unnormalized sum of the same gradients lowers collision success to 60.6\%. Under constraint-first selection, SCG achieves orientation-qualified success comparable to a tuned fixed-weight sum. With unchanged joint-limit and smoothness budgets, SCG maintains high success on a score-based planner, where transferred fixed weights reduce success on arm tasks, and raises the valid-candidate fraction on a fixed-weight planner. These two budgets carry across scenes, guide ensembles, and planners without retuning.},
+	language = {en},
+	journal = {Robotics and Autonomous Systems},
+	author = {Chen, Jianqiang and Wang, Yusheng and Ota, Jun},
+	month = mar,
+	year = {2027},
+	keywords = {Diffusion models, Motion planning, Robot manipulation, Training-free guidance, Multi-objective optimization, Collision avoidance},
+	pages = {105911},
+	selected = {true}
+}
+
+@article{chen_sampling_2026,
+  author={Chen, Jianqiang and Wang, Yusheng and Takamido, Ryota and Ota, Jun},
+  journal={IEEE Robotics and Automation Letters}, 
+  title={Sampling-Based Motion Planning Using DMPs Under a Novel Scaling Approach}, 
+  year={2026},
+  volume={11},
+  number={9},
+  pages={10170-10177},
+  abstract={This letter proposes a sampling-based motion planning method that rapidly obtains feasible solutions while ensuring high path quality and asymptotic optimality. By leveraging Dynamic Movement Primitives (DMPs) to encode learned motion patterns, our novel linear-interpolation scaling of DMPs parameters enhances generalization across the robot's workspace. DMPs-generated reference trajectories guide a sampling-based optimizer, significantly accelerating convergence. In 2D wall-gap benchmarks, our method achieved initial feasible paths in an average of 0.105 seconds, outperforming RRT* by over 88% in first-solution time, while maintaining lower first-solution costs. In UR5 box scenarios, it located initial solutions in 2.224 seconds, which is more than 70% faster than GMR-RRT*, and found optimal paths with costs reduced by up to 42%. In a shelf task, our method attained a 100% success rate, with first-solution times averaging 0.0938 seconds and final costs reduced by up to 41% compared to RRT*. These results demonstrate that coupling DMPs adaptability with informed sampling yields shorter paths, faster computation, and improved reliability in motion planning.},
+  keywords={Timing;Costing;Costs;Robots;Motion planning;Algorithms;Trajectory;Learning (artificial intelligence);Planning;Convergence;Motion planning;learning from demonstrations;dynamic movement primitives;sampling-based planning},
+  url={https://ieeexplore.ieee.org/document/11600996/},
+  html={https://ieeexplore.ieee.org/document/11600996/},
+  doi={10.1109/LRA.2026.3711877},
+  ISSN={2377-3766},
+  month={Sep.},
+  selected = {true}
+}
+
 @article{chen_data_2024,
 	title = {Data {Fusion} of {Dual} {Foot}-{Mounted} {INS} {Based} on {Human} {Step} {Length} {Model}},
 	volume = {24},
@@ -15,10 +52,8 @@
 	urldate = {2024-04-03},
 	journal = {Sensors},
 	author = {Chen, Jianqiang and Liu, Gang and Guo, Meifeng},
-	month = jan,
+	month = feb,
 	year = {2024},
-	note = {Number: 4
-Publisher: Multidisciplinary Digital Publishing Institute},
 	keywords = {ZUPT, pedestrian navigation, INS, MIMU, bipedal constraint algorithm, human step length model},
 	pages = {1073},
 	selected = {true}
@@ -60,20 +95,4 @@ Publisher: Multidisciplinary Digital Publishing Institute},
 	month = may,
 	year = {2022},
 	pages = {1085--1090}
-}
-
-@article{chen_sampling_2026,
-  author={Chen, Jianqiang and Wang, Yusheng and Takamido, Ryota and Ota, Jun},
-  journal={IEEE Robotics and Automation Letters}, 
-  title={Sampling-Based Motion Planning Using DMPs Under a Novel Scaling Approach}, 
-  year={2026},
-  volume={11},
-  number={9},
-  pages={10170-10177},
-  abstract={This letter proposes a sampling-based motion planning method that rapidly obtains feasible solutions while ensuring high path quality and asymptotic optimality. By leveraging Dynamic Movement Primitives (DMPs) to encode learned motion patterns, our novel linear-interpolation scaling of DMPs parameters enhances generalization across the robot's workspace. DMPs-generated reference trajectories guide a sampling-based optimizer, significantly accelerating convergence. In 2D wall-gap benchmarks, our method achieved initial feasible paths in an average of 0.105 seconds, outperforming RRT* by over 88% in first-solution time, while maintaining lower first-solution costs. In UR5 box scenarios, it located initial solutions in 2.224 seconds, which is more than 70% faster than GMR-RRT*, and found optimal paths with costs reduced by up to 42%. In a shelf task, our method attained a 100% success rate, with first-solution times averaging 0.0938 seconds and final costs reduced by up to 41% compared to RRT*. These results demonstrate that coupling DMPs adaptability with informed sampling yields shorter paths, faster computation, and improved reliability in motion planning.},
-  keywords={Timing;Costing;Costs;Robots;Motion planning;Algorithms;Trajectory;Learning (artificial intelligence);Planning;Convergence;Motion planning;learning from demonstrations;dynamic movement primitives;sampling-based planning},
-  doi={10.1109/LRA.2026.3711877},
-  ISSN={2377-3766},
-  month={Sep.},
-  selected = {true}
 }

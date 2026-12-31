@@ -161,6 +161,15 @@ cv:
         end_date: 2018-09
 
     Publications:
+      - title: Scale-Normalized Multi-Constraint Guidance for Diffusion-Based Motion Planning
+        authors:
+          - Jianqiang Chen
+          - Yusheng Wang
+          - Jun Ota
+        journal: Robotics and Autonomous Systems
+        date: 2027-03
+        url: https://doi.org/10.1016/j.robot.2026.105911
+
       - title: Sampling-Based Motion Planning Using DMPs Under a Novel Scaling Approach
         authors:
           - Jianqiang Chen
@@ -177,7 +186,7 @@ cv:
           - Gang Liu
           - Meifeng Guo
         journal: Sensors
-        date: 2024-01
+        date: 2024-02
         url: https://doi.org/10.3390/s24041073
 
       - title: An SVM-Based Pedestrian Gait Recognition Algorithm Using a Foot-Mounted IMU
