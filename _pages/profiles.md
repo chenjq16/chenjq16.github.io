@@ -3,7 +3,7 @@ layout: profiles
 permalink: /people/
 title: family
 description: members of my family
-nav: false
+nav: true
 nav_order: 6
 
 profiles:
