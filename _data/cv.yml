@@ -136,12 +136,28 @@ cv:
     #     summary: Awarded for outstanding scientific achievement
 
     Projects:
+      - name: Diffusion-Based Motion Planning
+        summary: Mobile Robotics Laboratory, The University of Tokyo
+        highlights:
+          - Developed scale-normalized guidance to balance multiple constraints
+          - Improved end-effector orientation control while maintaining collision avoidance
+        start_date: 2025
+        end_date: 2026
+
+      - name: Sampling-Based Motion Planning
+        summary: Mobile Robotics Laboratory, The University of Tokyo
+        highlights:
+          - Combined dynamic movement primitives with guided sampling
+          - Improved planning efficiency and path quality in cluttered environments
+        start_date: 2023
+        end_date: 2025
+
       - name: Pedestrian Navigation
         summary: Engineering Research Center for Navigation Technology, Department of Precision Instrument, Tsinghua University
         highlights:
-          - Developed an embedded system for pedestrian navigation
-          - Developed pedestrian motion-state recognition algorithms
-          - Established a pedestrian motion-state database
+          - Developed a dual-foot inertial navigation algorithm to reduce position drift
+          - Developed an SVM-based gait recognition algorithm
+          - Built an embedded system and a pedestrian motion-state database
         start_date: 2020-03
         end_date: 2023-08
 
