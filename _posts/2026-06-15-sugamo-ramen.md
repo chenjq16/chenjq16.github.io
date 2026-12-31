@@ -4,7 +4,7 @@ title: Three Favorite Ramen Shops in Sugamo
 date: 2026-06-15 11:59:00-0400
 permalink: /blog/2026/sugamo-ramen/
 description: Three ramen shops worth trying near Sugamo Station in Tokyo
-tags: gourmet, comments
+tags: gourmet
 categories: personal
 giscus_comments: true
 related_posts: true
