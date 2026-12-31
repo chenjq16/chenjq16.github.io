@@ -1,23 +1,13 @@
 ---
 layout: page
-title: submenus
-nav: false
-published: false
+title: more
+nav: true
 nav_order: 7
 dropdown: true
 children:
-  - title: projects
-    permalink: /projects/
+  - title: blog
+    permalink: /blog/
   - title: divider
-  - title: repositories
-    permalink: /repositories/
-  - title: divider
-  - title: profiles
+  - title: family
     permalink: /people/
-  - title: divider
-  - title: bookshelf
-    permalink: /books/
-  # - title: divider
-  # - title: teaching
-  #   permalink: /teaching/
 ---
