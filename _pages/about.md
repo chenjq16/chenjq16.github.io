@@ -33,4 +33,4 @@ My research focuses on robotic motion planning, learning from demonstration, and
 
 Outside of research, I enjoy basketball, movies, and TV series. :basketball: :movie_camera: :tv: :robot:
 
-[![Top Langs]({{ site.external_services.github_readme_stats_url }}/api/top-langs/?username=chenjq16&layout=donut&theme=dracula)](https://github.com/stats-organization/github-stats-extended)
+[![Top Langs](https://raw.githubusercontent.com/chenjq16/chenjq16/main/profile/top-langs.svg)](https://github.com/stats-organization/github-stats-extended)
