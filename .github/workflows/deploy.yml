@@ -55,6 +55,14 @@ on:
       - "!docs/FAQ.md"
       - "!docs/INSTALL.md"
       - "!README.md"
+  # These workflows commit their results with the default token, which does not
+  # trigger the push event above, so deploy again once they have finished.
+  workflow_run:
+    workflows: ["Render a CV", "Update Google Scholar Citations"]
+    types: [completed]
+    branches:
+      - master
+      - main
   workflow_dispatch:
 
 permissions:
@@ -62,6 +70,7 @@ permissions:
 
 jobs:
   deploy:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     # available images: https://github.com/actions/runner-images#available-images
     runs-on: ubuntu-latest
     steps:
