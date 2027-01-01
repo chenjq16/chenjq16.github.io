@@ -159,7 +159,7 @@ cv:
           - Developed an SVM-based gait recognition algorithm
           - Built an embedded system and a pedestrian motion-state database
         start_date: 2020-03
-        end_date: 2023-08
+        end_date: 2023-06
 
       - name: Microsphere Cleaning Device for Biological Detection
         summary: School of Medicine, Tsinghua University
@@ -227,16 +227,16 @@ cv:
 
     Skills:
       - name: Robotics
-        level: Master
+        level: Advanced
         icon: fa-solid fa-robot
         keywords: "ROS, Motion Planning, Deep Learning"
-        summary: "Master — ROS, Motion Planning, Deep Learning"
+        summary: "Advanced — ROS, Motion Planning, Deep Learning"
 
       - name: Programming
-        level: Master
+        level: Advanced
         icon: fa-solid fa-code
         keywords: "Python, C/C++, MATLAB"
-        summary: "Master — Python, C/C++, MATLAB"
+        summary: "Advanced — Python, C/C++, MATLAB"
 
       - name: Embedded Systems
         level: Intermediate
